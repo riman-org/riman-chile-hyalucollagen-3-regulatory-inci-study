@@ -855,5 +855,9 @@
       ],
       "conclusion": "Le complexe Hyalucollagen-3 de RIMAN Skincare démontre un fort potentiel sur le marché chilien grâce à la haute confiance des consommateurs dans la transparence INCI descendante (91,0 % Top-2-Box). Cependant, des défis importants persistent en matière de confiance réglementaire (moyenne de conformité ISP : 3,04) et d'adaptation de la texture pour les climats secs (moyenne : 2,69). Le NPS négatif (-18,0) souligne la nécessité de mécanismes améliorés de preuve d'efficacité, tels que des données cliniques liées par QR et un étiquetage ISP plus clair. Les itérations futures devraient prioriser les textures légères pour le microclimat aride de Santiago et aborder la sensibilité aux prix par des promotions ciblées pour le segment à revenus moyens-supérieurs, qui montre actuellement la meilleure réceptivité."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
